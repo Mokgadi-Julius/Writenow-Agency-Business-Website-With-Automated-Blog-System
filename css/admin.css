@@ -1,0 +1,418 @@
+/* admin.css */
+:root {
+    --primary-color: #b1160b;
+    --secondary-color: #1A1C27;
+    --text-color: #333;
+    --light-bg: #f8f8f8;
+    --white: #ffffff;
+    --accent-color: #FFD700;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--light-bg);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: var(--primary-color);
+}
+
+#project-management {
+    padding: 40px 0;
+}
+
+#project-management h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+form {
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+form button {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+}
+
+form button:hover {
+    background-color: var(--secondary-color);
+}
+
+#projectsList {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.project-item {
+    background-color: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.project-item:hover {
+    transform: translateY(-5px);
+}
+
+.project-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+
+.project-item .project-info {
+    padding: 15px;
+}
+
+.project-item h3 {
+    margin-top: 0;
+    color: var(--primary-color);
+}
+
+.project-item button {
+    background-color: #dc3545;
+    color: var(--white);
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 14px;
+}
+
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+.alert-success {
+    color: #155724;
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+}
+
+.alert-danger {
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+}
+
+.project-item button:hover {
+    background-color: #c82333;
+}
+
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    #projectsList {
+        grid-template-columns: 1fr;
+    }
+    #blog-management {
+        padding: 40px 0;
+    }
+    
+    #blog-management h2 {
+        color: var(--primary-color);
+        margin-bottom: 20px;
+        font-size: 24px;
+    }
+    
+    #addBlogForm {
+        background-color: var(--white);
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        margin-bottom: 40px;
+    }
+    
+    #addBlogForm input[type="text"],
+    #addBlogForm textarea,
+    #addBlogForm select {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 20px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        font-size: 16px;
+        transition: border-color 0.3s ease;
+    }
+    
+    #addBlogForm input[type="text"]:focus,
+    #addBlogForm textarea:focus,
+    #addBlogForm select:focus {
+        border-color: var(--primary-color);
+        outline: none;
+    }
+    
+    #addBlogForm textarea {
+        min-height: 150px;
+        resize: vertical;
+    }
+    
+    #addBlogForm input[type="file"] {
+        margin-bottom: 20px;
+    }
+    
+    #addBlogForm button {
+        background-color: var(--primary-color);
+        color: var(--white);
+        border: none;
+        padding: 12px 24px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        font-size: 16px;
+        font-weight: bold;
+    }
+    
+    #addBlogForm button:hover {
+        background-color: var(--secondary-color);
+    }
+    
+    #blogsList table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: var(--white);
+        box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        border-radius: 10px;
+        overflow: hidden;
+    }
+    
+    #blogsList th,
+    #blogsList td {
+        padding: 15px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+    }
+    
+    #blogsList th {
+        background-color: var(--secondary-color);
+        color: var(--white);
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+    
+    #blogsList tr:last-child td {
+        border-bottom: none;
+    }
+    
+    #blogsList tr:hover {
+        background-color: #f5f5f5;
+    }
+    
+    #blogsList .delete-blog,
+    #blogsList a {
+        padding: 8px 12px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    
+    #blogsList .delete-blog {
+        background-color: #dc3545;
+        color: var(--white);
+        border: none;
+        cursor: pointer;
+        margin-left: 10px;
+    }
+    
+    #blogsList .delete-blog:hover {
+        background-color: #c82333;
+    }
+    
+    #blogsList a {
+        background-color: var(--primary-color);
+        color: var(--white);
+    }
+    
+    #blogsList a:hover {
+        background-color: var(--secondary-color);
+    }
+    
+    @media (max-width: 768px) {
+        #blogsList table {
+            font-size: 14px;
+        }
+    
+        #blogsList th,
+        #blogsList td {
+            padding: 10px;
+        }
+    
+        #blogsList .delete-blog,
+        #blogsList a {
+            padding: 6px 10px;
+            font-size: 12px;
+        }}
+
+        /* Existing CSS... */
+
+/* Manage Blogs Section Styles */
+#blog-management {
+    padding: 40px 0;
+}
+
+#blog-management h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#blogsList table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: var(--white);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#blogsList th,
+#blogsList td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+#blogsList th {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#blogsList tr:last-child td {
+    border-bottom: none;
+}
+
+#blogsList tr:hover {
+    background-color: #f5f5f5;
+    transition: background-color 0.3s ease;
+}
+
+#blogsList .actions {
+    display: flex;
+    gap: 10px;
+}
+
+#blogsList .edit-btn,
+#blogsList .delete-btn {
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+}
+
+#blogsList .edit-btn {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+#blogsList .edit-btn:hover {
+    background-color: #8b1209;
+}
+
+#blogsList .delete-btn {
+    background-color: #dc3545;
+    color: var(--white);
+    border: none;
+}
+
+#blogsList .delete-btn:hover {
+    background-color: #c82333;
+}
+
+@media (max-width: 768px) {
+    #blogsList table {
+        font-size: 14px;
+    }
+
+    #blogsList th,
+    #blogsList td {
+        padding: 10px;
+    }
+
+    #blogsList .edit-btn,
+    #blogsList .delete-btn {
+        padding: 4px 8px;
+        font-size: 12px;
+    }
+}
+}

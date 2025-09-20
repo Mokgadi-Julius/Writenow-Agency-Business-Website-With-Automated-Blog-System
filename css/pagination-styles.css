@@ -1,0 +1,81 @@
+/* Pagination Container */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem 0;
+    gap: 0.25rem;
+}
+
+/* Individual Page Links */
+.pagination a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 2.5rem;
+    height: 2.5rem;
+    padding: 0 0.5rem;
+    margin: 0 0.125rem;
+    color: #000000;
+    text-decoration: none;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Active Page */
+.pagination a.active {
+    background-color: #960000;
+    color: #fff;
+    border-color: #960000;
+}
+
+/* Hover Effects */
+.pagination a:hover:not(.active) {
+    background-color: #000000;
+    border-color: #ccc;
+}
+
+/* First, Previous, Next, Last Buttons */
+.pagination a.first,
+.pagination a.prev,
+.pagination a.next,
+.pagination a.last {
+    font-size: 1.2rem;
+    padding: 0 0.75rem;
+}
+
+/* Ellipsis */
+.pagination .ellipsis {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 2.5rem;
+    height: 2.5rem;
+    margin: 0 0.125rem;
+    color: #cf0000;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 480px) {
+    .pagination {
+        gap: 0.125rem;
+    }
+    
+    .pagination a {
+        min-width: 2rem;
+        height: 2rem;
+        padding: 0 0.25rem;
+        font-size: 0.875rem;
+    }
+    
+    .pagination .ellipsis {
+        min-width: 1.5rem;
+    }
+    
+    .pagination a.first,
+    .pagination a.last {
+        display: none;
+    }
+}

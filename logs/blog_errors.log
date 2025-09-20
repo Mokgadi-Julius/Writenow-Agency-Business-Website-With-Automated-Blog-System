@@ -1,0 +1,4 @@
+[2024-11-17 11:20:45] Blog creation failed {"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'last_modified' in 'field list'","user_id":2,"template_id":3}
+[2024-11-17 11:21:14] Blog creation failed {"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'last_modified' in 'field list'","user_id":2,"template_id":3}
+[2024-11-17 11:21:26] Blog creation failed {"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'last_modified' in 'field list'","user_id":2,"template_id":3}
+[2024-11-17 11:21:45] Blog creation failed {"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'last_modified' in 'field list'","user_id":2,"template_id":3}

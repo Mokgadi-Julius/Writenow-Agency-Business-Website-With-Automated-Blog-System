@@ -1,0 +1,57 @@
+# WriteNow Agency Robots.txt Configuration
+# Last updated: 2024-11-13
+
+# Allow all crawlers
+User-agent: *
+
+# Allow access to these directories
+Allow: /images/
+Allow: /css/
+Allow: /js/
+Allow: /services/
+Allow: /blog/
+Allow: /uploads/
+
+# Block access to these directories (if you have them)
+Disallow: /cgi-bin/
+Disallow: /temp/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /includes/
+Disallow: /backup/
+Disallow: /ajax/
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /*.sql$
+Disallow: /*.zip$
+Disallow: /*.gz$
+Disallow: /*.env
+Disallow: /error_log
+Disallow: /.git/
+
+# Block sensitive files
+Disallow: /.htaccess
+Disallow: /readme.html
+Disallow: /license.txt
+Disallow: /error_log
+Disallow: /composer.json
+Disallow: /composer.lock
+Disallow: /package.json
+Disallow: /package-lock.json
+
+# Allow site verification pages
+Allow: /google*.html
+Allow: /yandex*.html
+Allow: /bing*.html
+
+# Crawl delay for specific bots (optional)
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: SemrushBot
+Crawl-delay: 10
+
+
+# Sitemaps
+Sitemap: https://writenowagency.com/sitemap.xml
+Sitemap: https://writenowagency.com/blog-sitemap.xml
